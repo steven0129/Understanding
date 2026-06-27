@@ -1,0 +1,4 @@
+wxPython
+requests
+tiktoken
+tantivy
